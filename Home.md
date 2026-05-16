@@ -29,16 +29,16 @@ RogueLike — консольная игра в жанре rogue-like, напис
 
 ## Разделы
 
-[Установка и запуск](https://github.com/aicooky05/wiki/Установка-и-запуск)
+[Установка и запуск](https://github.com/aicooky05/RogueLike/wiki/Установка-и-запуск)
 
-[Управление](https://github.com/aicooky05/wiki/Управление)
+[Управление](https://github.com/aicooky05/RogueLike/wiki/Управление)
 
-[Игровой процесс](https://github.com/aicooky05/wiki/Игровой-процесс)
+[Игровой процесс](https://github.com/aicooky05/RogueLike/wiki/Игровой-процесс)
 
 [Боевая система](https://github.com/aicooky05/RogueLike/wiki/Боевая-система)
 
-[Предметы и инвентарь](https://github.com/aicooky05/wiki/Предметы-и-инвентарь)
+[Предметы и инвентарь](https://github.com/aicooky05/RogueLike/wiki/Предметы-и-инвентарь)
 
-[Противники](https://github.com/aicooky05/wiki/Противники)
+[Противники](https://github.com/aicooky05/RogueLike/wiki/Противники)
 
-[Сохранения и статистика](https://github.com/aicooky05/wiki/Сохранения-и-статистика)
+[Сохранения и статистика](https://github.com/aicooky05/RogueLike/wiki/Сохранения-и-статистика)
